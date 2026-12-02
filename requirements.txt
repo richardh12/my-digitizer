@@ -1,0 +1,6 @@
+# Install these packages in Streamlit Community Cloud and locally.
+streamlit>=1.40.0,<2.0
+streamlit-image-coordinates==0.4.1
+Pillow>=10.0.0
+numpy>=1.26.0
+pandas>=2.1.0
